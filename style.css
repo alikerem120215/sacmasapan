@@ -1,0 +1,75 @@
+/* Genel Sayfa Ayarları */
+body {
+    background-color: #2d64d3; /* Ana koyu arka plan */
+    color: #ff0808;           /* Buz mavisi yazı rengi */
+    font-family: 'Courier New', Courier, monospace; /* Kodlama fontu */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Ana Kart/Panel Tasarımı */
+.card {
+    background-color: #00ff2a; /* Derin lacivert panel */
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #ffabfb;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(0, 210, 255, 0.15); /* Dış mavi parıltı */
+    width: 350px;
+}
+
+/* Başlık Stili */
+h1 {
+    color: #ff9d00; /* Parlak siber mavi */
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+    font-size: 24px;
+}
+
+/* Alt Metin */
+p {
+    color: #3bba90;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Teknolojik Buton Tasarımı */
+.tech-btn {
+    background-color: transparent;
+    color: #1a49e2;
+    border: 2px solid #9b4646;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Butona Fareyle Gelince */
+.tech-btn:hover {
+    background-color: rgba(0, 210, 255, 0.1);
+    box-shadow: 0 0 20px #00D2FF;
+    transform: scale(1.05); /* Hafif büyüme efekti */
+}
+
+/* Sonradan Eklenen H3 Mesajı */
+h3 {
+    color: white;           /* İstediğin gibi tam beyaz */
+    margin-top: 30px;
+    font-size: 18px;
+    line-height: 1.5;
+    animation: fadeIn 0.8s ease-in-out; /* Yumuşak belirme animasyonu */
+}
+
+/* Belirme Animasyonu Kodları */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

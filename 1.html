@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Hacker-OS</h1>
+        <h4>Sadece Hackerlar Veya Kodlama bilenler, yadda cesaret edenler gelsin</h4>
+        
+        <button id="buton" class="tech-btn">BASARSAN TÜM HAYATIN DEĞİŞECEK</button>
+        
+        <div id="mesaj-alani"></div>
+    </div>
+
+    <script>
+        // Butonu ve mesaj alanını JavaScript'e tanıtıyoruz
+        const buton = document.getElementById('buton');
+        
+        // DÜZELTİLEN SATIR BURASI: ID ismini doğru verdik
+        const mesajAlani = document.getElementById('mesaj-alani');
+
+        // Butona tıklandığında yapılacak işlemler
+        buton.addEventListener('click', function() {
+            // Beyaz renkli h3 elementini ekrana yazdırıyoruz
+            mesajAlani.innerHTML = '<h3>Başardın... 2 dakika içinde ışınlanacaksın</h3>';
+            
+            // Butonun metnini ve rengini senin istediğin gibi değiştiriyoruz
+            buton.textContent = "VERİ ALINDI";
+            buton.style.borderColor = "#84A98C"; 
+            buton.style.color = "#84A98C";
+        });
+    </script>
+
+</body>
+</html>
